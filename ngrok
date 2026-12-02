@@ -1,0 +1,2 @@
+"C:\Users\yogif\AppData\Local\Microsoft\WindowsApps\ngrok.exe" http 8000
+ngrok http 8000

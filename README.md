@@ -1,59 +1,294 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# STAFFO – Human Resource Information System (HRIS)
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**STAFFO** adalah aplikasi berbasis web untuk membantu perusahaan mengelola administrasi dan operasional sumber daya manusia secara terintegrasi. Aplikasi ini dirancang untuk mempermudah pengelolaan data karyawan, absensi, pengajuan cuti, lembur, hingga penggajian dalam satu sistem.
 
-## About Laravel
+STAFFO dikembangkan menggunakan **Laravel** dengan database **MySQL**, serta menerapkan sistem hak akses berdasarkan peran pengguna.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## ✨ Fitur Utama
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### 1. Authentication & Role Management
+- Login dan logout pengguna.
+- Pengelolaan hak akses berdasarkan role.
+- Pembagian akses Administrator, HR, dan Employee.
+- Pengaturan akun pengguna.
 
-## Learning Laravel
+### 2. Employee Management
+- Pengelolaan data karyawan.
+- Informasi departemen dan jabatan.
+- Status kepegawaian.
+- Detail profil karyawan.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### 3. Attendance Management
+- Pengelolaan data kehadiran karyawan.
+- Pencatatan dan pemantauan absensi.
+- Rekapitulasi kehadiran.
+- Pengelolaan jadwal kerja.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 4. Leave Management
+- Pengajuan cuti oleh karyawan.
+- Persetujuan atau penolakan pengajuan.
+- Pemantauan status pengajuan cuti.
+- Riwayat pengajuan cuti.
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+### 5. Overtime Management
+- Pengajuan lembur oleh karyawan.
+- Validasi dan persetujuan lembur.
+- Pencatatan durasi lembur.
+- Perhitungan nominal upah lembur berdasarkan ketentuan yang dikonfigurasi.
 
-## Agentic Development
+### 6. Payroll Management
+- Pengelolaan periode penggajian.
+- Pengaturan komponen gaji.
+- Perhitungan gaji pokok dan tunjangan.
+- Perhitungan pendapatan lembur yang telah disetujui.
+- Perhitungan potongan dan gaji bersih.
+- Persetujuan payroll.
+- Export data payroll ke CSV untuk simulasi transfer.
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+### 7. Dashboard & Reporting
+- Dashboard berdasarkan role pengguna.
+- Ringkasan informasi karyawan.
+- Statistik kehadiran.
+- Informasi pengajuan yang menunggu persetujuan.
+- Rekapitulasi dan laporan HR.
+
+---
+
+## 🛠️ Teknologi yang Digunakan
+
+| Teknologi | Keterangan |
+|---|---|
+| PHP 8.5.4 | Backend |
+| Laravel 13 | Backend Framework |
+| MySQL | Database |
+| HTML5 | Struktur halaman |
+| CSS3 | Styling |
+| JavaScript | Interaksi antarmuka |
+| Tailwind CSS | UI Framework |
+| Composer | Dependency Management |
+
+---
+
+## 👥 Hak Akses Pengguna
+
+STAFFO memiliki tiga role utama:
+
+| Role | Hak Akses |
+|---|---|
+| Administrator | Mengelola sistem, pengguna, data karyawan, konfigurasi, dan payroll |
+| HR | Mengelola administrasi SDM, data karyawan, serta validasi pengajuan |
+| Employee | Mengakses profil, absensi, pengajuan cuti, lembur, dan informasi payroll pribadi |
+
+---
+
+## ⚙️ Instalasi dan Konfigurasi
+
+### Persyaratan Sistem
+
+Pastikan perangkat sudah memiliki:
+
+- PHP 8.5 atau versi yang kompatibel.
+- Composer.
+- MySQL.
+- Web browser.
+- Ekstensi PHP yang dibutuhkan Laravel.
+
+### 1. Clone Repository
 
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+git clone https://github.com/USERNAME/STAFFO.git
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+Masuk ke direktori project:
 
-## Contributing
+```bash
+cd STAFFO
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### 2. Install Dependencies
 
-## Code of Conduct
+```bash
+composer install
+```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### 3. Konfigurasi Environment
 
-## Security Vulnerabilities
+Salin file `.env.example` menjadi `.env`.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+Windows:
 
-## License
+```bash
+copy .env.example .env
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-"# staffo" 
+Linux / macOS:
+
+```bash
+cp .env.example .env
+```
+
+### 4. Generate Application Key
+
+```bash
+php artisan key:generate
+```
+
+### 5. Konfigurasi Database
+
+Buat database MySQL dengan nama:
+
+```sql
+CREATE DATABASE nexthris;
+```
+
+Sesuaikan konfigurasi database pada file `.env`:
+
+```env
+APP_NAME=STAFFO
+APP_ENV=local
+APP_DEBUG=true
+APP_URL=http://localhost:8000
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=nexthris
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Sesuaikan username dan password database dengan konfigurasi lokal.
+
+### 6. Jalankan Migration
+
+```bash
+php artisan migrate
+```
+
+Jika project menyediakan seeder:
+
+```bash
+php artisan db:seed
+```
+
+### 7. Jalankan Aplikasi
+
+```bash
+php artisan serve
+```
+
+Buka aplikasi melalui browser:
+
+```text
+http://localhost:8000
+```
+
+---
+
+## 📁 Struktur Direktori
+
+Struktur utama aplikasi Laravel:
+
+```text
+STAFFO/
+│
+├── app/
+│   ├── Http/
+│   │   └── Controllers/
+│   │       ├── Administrator/
+│   │       ├── HR/
+│   │       └── Employee/
+│   │
+│   └── Models/
+│
+├── database/
+│   ├── migrations/
+│   ├── seeders/
+│   └── factories/
+│
+├── public/
+│
+├── resources/
+│   └── views/
+│       ├── administrator/
+│       ├── hr/
+│       ├── employee/
+│       └── layouts/
+│
+├── routes/
+│   └── web.php
+│
+├── storage/
+│
+├── .env.example
+├── artisan
+├── composer.json
+└── README.md
+```
+
+---
+
+## 💰 Sistem Perhitungan Payroll
+
+STAFFO menggunakan pendekatan perhitungan payroll berdasarkan komponen pendapatan dan potongan.
+
+**Rumus gaji kotor:**
+
+```text
+Gaji Kotor = Gaji Pokok + Total Pendapatan
+```
+
+**Rumus gaji bersih:**
+
+```text
+Gaji Bersih = Gaji Kotor - Total Potongan
+```
+
+Komponen pendapatan dapat mencakup:
+- Gaji pokok.
+- Tunjangan tetap.
+- Tunjangan variabel.
+- Insentif.
+- Upah lembur yang telah disetujui.
+
+Upah lembur dihitung berdasarkan dasar upah lembur, durasi, dan tarif pengali yang diterapkan.
+
+---
+
+## 📌 Catatan Pengembangan
+
+- Export payroll CSV saat ini digunakan untuk kebutuhan rekapitulasi dan simulasi transfer.
+- Nomor rekening pada export simulasi masih menggunakan data dummy.
+- Aplikasi belum terintegrasi langsung dengan layanan perbankan.
+- Konfigurasi perhitungan payroll perlu disesuaikan dengan kebijakan perusahaan dan ketentuan ketenagakerjaan yang berlaku.
+
+---
+
+## 🚀 Pengembangan Selanjutnya
+
+Beberapa pengembangan yang dapat dilakukan:
+
+- Integrasi notifikasi secara real-time.
+- Pengembangan sistem approval bertingkat.
+- Integrasi mesin fingerprint atau perangkat absensi.
+- Integrasi payment gateway atau layanan perbankan.
+- Pengembangan laporan dan analitik HR.
+- Peningkatan keamanan dan audit aktivitas pengguna.
+
+---
+
+## 👨‍💻 Developer
+
+**STAFFO – Human Resource Information System**
+
+Developed as a web-based Human Resource Information System project.
+
+**Technology:** Laravel · PHP · MySQL · Tailwind CSS
+
+---
+
+## 📄 License
+
+Project ini dikembangkan untuk kebutuhan pembelajaran dan pengembangan sistem informasi manajemen sumber daya manusia. Ketentuan penggunaan dan distribusi dapat disesuaikan oleh pemilik repository.

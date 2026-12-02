@@ -1,0 +1,50 @@
+
+# Environment dan konfigurasi rahasia
+.env
+.env.*
+!.env.example
+
+# Dependencies
+/vendor
+/node_modules
+
+# Laravel cache dan hasil runtime
+/storage/*.key
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+
+/bootstrap/cache/*.php
+
+# File hasil testing
+.phpunit.cache
+/.phpunit.cache
+/coverage
+
+# IDE dan editor
+/.idea
+/.vscode
+*.sublime-workspace
+*.swp
+*.swo
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log
+*.log
+
+# Build assets
+/public/build
+/public/hot
+
+# File sementara
+*.tmp
+*.temp
+
+# Ngrok executable
+/ngrok
+/ngrok.exe
